@@ -1,0 +1,1027 @@
+
+
+
+:root {
+    --sky-blue: #67b7ed;
+    --light-blue: #a5d4f4;
+    --panel-blue: rgba(188, 220, 250, 0.55);
+    --panel-border: rgba(255, 255, 255, 0.55);
+    --pixel-white: #f5f5ed;
+    --pixel-dark: #101c29;
+    --pixel-green: #48a878;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "VT323", monospace;
+    color: var(--pixel-dark);
+    overflow-x: hidden;
+    background: transparent;
+    position: relative;
+    isolation: isolate;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+
+
+.page-background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            180deg,
+            #160c43 0%,
+            #262b72 20%,
+            #327cc8 48%,
+            #6bc5f0 72%,
+            #54b77d 91%,
+            #23764e 100%
+        );
+}
+
+
+
+.page-background::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        radial-gradient(2px 2px at 10% 8%, white, transparent),
+        radial-gradient(2px 2px at 30% 15%, white, transparent),
+        radial-gradient(3px 3px at 65% 5%, white, transparent),
+        radial-gradient(2px 2px at 82% 17%, white, transparent),
+        radial-gradient(3px 3px at 95% 9%, white, transparent),
+        radial-gradient(2px 2px at 45% 23%, white, transparent);
+
+    background-size: 350px 220px;
+    opacity: 0.7;
+}
+
+
+
+.page-background::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 170px;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 100%,
+            #2d985f 0%,
+            transparent 60%
+        ),
+        radial-gradient(
+            ellipse at 75% 100%,
+            #43ad70 0%,
+            transparent 65%
+        ),
+        linear-gradient(
+            180deg,
+            transparent,
+            rgba(36, 132, 83, 0.65)
+        );
+
+    filter: blur(3px);
+}
+
+
+
+.main-header {
+    width: 100%;
+    min-height: 95px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 8px 2.5%;
+    gap: 18px;
+}
+
+.header-logo {
+    width: 224px;
+    flex-shrink: 0;
+}
+
+.header-logo img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.header-logo a {
+    display: flex;
+    flex-direction: column;
+
+    font-family: "Press Start 2P", monospace;
+    font-size: 16px;
+    line-height: 1.9;
+
+    color: #ffc52d;
+    text-decoration: none;
+
+    text-shadow:
+        3px 3px 0 #824414,
+        -1px -1px 0 #fff0a0;
+}
+
+.header-logo a span:last-child {
+    font-size: 11px;
+    color: #ffd968;
+}
+
+
+
+.header-search {
+    position: relative;
+    flex: 1;
+    max-width: 900px;
+    width: 100%;
+    margin-left: auto;
+}
+
+.header-search i {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    color: white;
+    font-size: 18px;
+    opacity: 0.75;
+    z-index: 2;
+}
+
+.header-search input {
+    width: 100%;
+    height: 53px;
+
+    background: rgba(224, 231, 255, 0.2);
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 18px;
+
+    outline: none;
+    padding: 10px 20px 10px 50px;
+
+    color: white;
+    font-size: 22px;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.header-search input::placeholder {
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.header-search input:focus {
+    border-color: white;
+    background: rgba(224, 231, 255, 0.28);
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.15);
+}
+
+
+
+.main-wrapper {
+    padding: 0 2.3%;
+}
+
+.homepage-panel {
+    position: relative;
+    width: 100%;
+    min-height: 900px;
+
+    border: 1px solid rgba(255, 255, 255, 0.4);
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(172, 204, 240, 0.22),
+            rgba(193, 232, 250, 0.4)
+        );
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    overflow: hidden;
+}
+
+
+
+.showcase {
+    padding: 25px 30px 15px;
+}
+
+.showcase-art {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.showcase-art img {
+    display: block;
+
+    width: 100%;
+    max-height: 300px;
+
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+
+
+.game-logo {
+    width: 100%;
+    text-align: center;
+    z-index: 1;
+}
+
+.game-logo img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+
+    object-fit: contain;
+}
+
+.game-logo p {
+    font-size: 18px;
+    letter-spacing: 5px;
+
+    color: white;
+
+    text-shadow: 1px 2px 3px #183a6b;
+    margin-top: 10px;
+}
+
+.logo-decoration {
+    font-size: 28px;
+    color: #f8db73;
+}
+
+
+
+.art-placeholder {
+    width: 100%;
+    height: 245px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    overflow: hidden;
+
+    border-radius: 4px;
+
+    color: white;
+    text-align: center;
+
+    border: 2px dashed rgba(255, 255, 255, 0.4);
+    text-shadow: 2px 2px 2px #263f54;
+}
+
+.art-placeholder span {
+    font-family: "Press Start 2P";
+    font-size: clamp(10px, 1.3vw, 16px);
+}
+
+.art-placeholder small {
+    margin-top: 12px;
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+.farmhouse {
+    background: linear-gradient(135deg, #e4a46c, #9e603d 50%, #506d49);
+}
+
+.farm-shop {
+    background: linear-gradient(135deg, #8dba73, #a65b45 50%, #526d45);
+}
+
+
+
+.homepage-content {
+    padding: 25px 3.8% 65px;
+}
+
+
+
+.about-card {
+    min-height: 410px;
+
+    background: rgba(218, 235, 255, 0.43);
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 65px;
+
+    padding: 25px 28px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.about-card h2 {
+    font-family: "Press Start 2P";
+    font-size: clamp(17px, 2.5vw, 28px);
+
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    font-size: clamp(16px, 1.6vw, 21px);
+    line-height: 1.15;
+
+    letter-spacing: 2px;
+    font-weight: 500;
+
+    margin: 0;
+}
+
+
+
+.category-grid {
+    align-items: stretch;
+}
+
+.category-card {
+    width: 100%;
+    min-height: 190px;
+
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 27px;
+
+    background: rgba(211, 232, 250, 0.5);
+
+    color: #071b2a;
+
+    position: relative;
+    overflow: hidden;
+
+    transition: 0.25s;
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+.category-card:hover {
+    transform: translateY(-5px) scale(1.015);
+
+    background: rgba(237, 246, 255, 0.75);
+
+    box-shadow: 0 12px 25px rgba(20, 58, 96, 0.16);
+}
+
+.category-card:active {
+    transform: scale(0.98);
+}
+
+.category-card:focus-visible {
+    outline: 3px solid #fff0a0;
+    outline-offset: 4px;
+}
+
+.category-card-content {
+    height: 100%;
+    min-height: 190px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+}
+
+.category-card h3 {
+    font-family: "Press Start 2P";
+    font-size: clamp(13px, 2.3vw, 25px);
+
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.category-card small {
+    display: none;
+
+    font-size: 16px;
+    margin-top: 12px;
+    color: #334d60;
+}
+
+.category-card:hover small {
+    display: block;
+}
+
+
+
+.category-image-placeholder {
+    display: none;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+
+
+.panel-footer {
+    position: absolute;
+    bottom: 0;
+
+    width: 100%;
+    padding: 13px;
+
+    background: rgba(39, 101, 84, 0.22);
+
+    text-align: center;
+    color: white;
+
+    font-size: 15px;
+    letter-spacing: 4px;
+}
+
+.panel-footer span {
+    color: #ffe28a;
+    padding: 0 10px;
+}
+
+
+
+.encyclopedia-section {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.encyclopedia-heading {
+    text-align: center;
+    color: white;
+    margin-bottom: 35px;
+
+    text-shadow: 2px 2px 3px rgba(25, 43, 76, 0.5);
+}
+
+.encyclopedia-heading span {
+    font-size: 15px;
+    letter-spacing: 4px;
+}
+
+.encyclopedia-heading h2 {
+    font-family: "Press Start 2P";
+    font-size: clamp(19px, 3vw, 30px);
+    margin: 20px 0;
+}
+
+.encyclopedia-heading p {
+    font-size: 21px;
+}
+
+.encyclopedia-section .entry-card {
+    background: rgba(255, 255, 255, 0.88);
+}
+
+.encyclopedia-section .entry-name {
+    color: #172d43;
+}
+
+.encyclopedia-section .entry-image {
+    background: rgba(230, 241, 247, 0.8);
+}
+
+.encyclopedia-section .filter-chip {
+    background: rgba(255, 255, 255, 0.65);
+    color: #17334b;
+}
+
+.encyclopedia-section .filter-chip.active {
+    background: #234d67;
+    color: white;
+}
+
+.encyclopedia-section .results-meta {
+    color: white;
+    font-size: 17px;
+}
+
+.load-more-btn {
+    background: #234d67;
+    color: white;
+
+    border: 2px solid white;
+    padding: 12px 25px;
+
+    font-family: "Press Start 2P";
+    font-size: 10px;
+}
+
+.load-more-btn:hover {
+    background: #326e8d;
+    color: white;
+}
+
+
+
+.detail-modal {
+    background: #eaf4fa;
+
+    border: 3px solid white;
+    border-radius: 15px;
+
+    padding: 25px;
+
+    font-family: "VT323", monospace;
+}
+
+.detail-modal h3 {
+    font-family: "Press Start 2P";
+    font-size: 16px;
+    line-height: 1.8;
+
+    color: #183c55;
+}
+
+.detail-modal p {
+    font-size: 21px;
+    line-height: 1.4;
+
+    color: #39576a;
+}
+
+.detail-art {
+    background: rgba(173, 211, 236, 0.4);
+    border-radius: 12px;
+}
+
+
+
+.wiki-footer {
+    background: rgba(18, 40, 48, 0.85);
+    color: white;
+
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.wiki-footer h4 {
+    font-family: "Press Start 2P";
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.wiki-footer p {
+    font-size: 20px;
+}
+
+.wiki-footer small {
+    color: #b9cbd0;
+}
+
+
+
+
+
+@media (max-width: 1199.98px) {
+
+    .showcase {
+        padding: 25px 20px 15px;
+    }
+
+    .showcase-art img {
+        max-height: 250px;
+    }
+
+    .about-card {
+        padding: 25px 22px;
+    }
+
+    .about-card p {
+        letter-spacing: 1.5px;
+    }
+
+}
+
+
+
+@media (max-width: 991.98px) {
+
+    .homepage-panel {
+        min-height: auto;
+    }
+
+    .showcase {
+        padding: 35px 20px 25px;
+    }
+
+    .showcase-art img {
+        max-height: 190px;
+    }
+
+    .game-logo img {
+        max-width: 420px;
+    }
+
+    .homepage-content {
+        padding: 20px 3% 45px;
+    }
+
+    .about-card {
+        min-height: 300px;
+        border-radius: 50px;
+    }
+
+    .category-card,
+    .category-card-content {
+        min-height: 170px;
+    }
+
+    .category-card h3 {
+        font-size: clamp(12px, 2vw, 20px);
+    }
+
+    .panel-footer {
+        position: relative;
+    }
+
+}
+
+
+
+@media (max-width: 767.98px) {
+
+    .main-header {
+        min-height: auto;
+        padding: 20px 15px;
+    }
+
+    .header-logo {
+        width: 190px;
+    }
+
+    .header-search {
+        max-width: 100%;
+    }
+
+    .header-search input {
+        height: 48px;
+    }
+
+    .main-wrapper {
+        padding: 0 15px;
+    }
+
+    .showcase {
+        padding: 30px 15px 20px;
+    }
+
+    .showcase-art img {
+        max-height: 140px;
+    }
+
+    .game-logo img {
+        max-width: 350px;
+    }
+
+    .game-logo p {
+        font-size: 16px;
+        letter-spacing: 3px;
+    }
+
+    .homepage-content {
+        padding: 15px 20px 40px;
+    }
+
+    .about-card {
+        min-height: auto;
+        padding: 35px 25px;
+        border-radius: 45px;
+    }
+
+    .about-card p {
+        font-size: 19px;
+        line-height: 1.2;
+        letter-spacing: 1.5px;
+    }
+
+    .category-card,
+    .category-card-content {
+        min-height: 150px;
+    }
+
+    .category-card {
+        border-radius: 22px;
+    }
+
+    .category-card h3 {
+        font-size: clamp(10px, 2.2vw, 16px);
+        letter-spacing: 1px;
+    }
+
+    .category-card small {
+        font-size: 14px;
+    }
+
+    .encyclopedia-section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+}
+
+
+
+@media (max-width: 575.98px) {
+
+    .main-header {
+        padding: 18px 12px;
+    }
+
+    .header-logo {
+        width: 175px;
+    }
+
+    .header-search input {
+        height: 45px;
+        font-size: 19px;
+        border-radius: 15px;
+    }
+
+    .main-wrapper {
+        padding: 0 12px;
+    }
+
+    .showcase {
+        padding: 22px 8px 18px;
+    }
+
+    .showcase-art img {
+        max-height: 105px;
+    }
+
+    .game-logo img {
+        max-width: 280px;
+    }
+
+    .game-logo p {
+        font-size: 13px;
+        letter-spacing: 2px;
+    }
+
+    .homepage-content {
+        padding: 10px 12px 35px;
+    }
+
+    .about-card {
+        padding: 28px 18px;
+        border-radius: 35px;
+    }
+
+    .about-card h2 {
+        font-size: 17px;
+        letter-spacing: 3px;
+    }
+
+    .about-card p {
+        font-size: 17px;
+        line-height: 1.25;
+        letter-spacing: 1px;
+    }
+
+    .category-card,
+    .category-card-content {
+        min-height: 125px;
+    }
+
+    .category-card {
+        border-radius: 18px;
+    }
+
+    .category-card-content {
+        padding: 10px 5px;
+    }
+
+    .category-card h3 {
+        font-size: clamp(9px, 2.5vw, 12px);
+        letter-spacing: 0;
+        line-height: 1.7;
+    }
+
+    .category-card small {
+        display: none;
+    }
+
+    .panel-footer {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .encyclopedia-section {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .encyclopedia-heading span {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .encyclopedia-heading h2 {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .encyclopedia-heading p {
+        font-size: 17px;
+    }
+
+    .detail-modal {
+        padding: 18px;
+        margin: 10px;
+    }
+
+    .detail-modal h3 {
+        font-size: 13px;
+    }
+
+    .detail-modal p {
+        font-size: 19px;
+    }
+
+    .wiki-footer h4 {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+}
+
+
+
+@media (max-width: 359.98px) {
+
+    .header-logo {
+        width: 155px;
+    }
+
+    .game-logo img {
+        max-width: 230px;
+    }
+
+    .showcase-art img {
+        max-height: 85px;
+    }
+
+    .about-card {
+        padding: 24px 14px;
+    }
+
+    .about-card p {
+        font-size: 16px;
+    }
+
+    .category-card,
+    .category-card-content {
+        min-height: 110px;
+    }
+
+    .category-card h3 {
+        font-size: 8px;
+    }
+
+}
+
+
+
+
+header.container-fluid {
+    position: relative;
+    z-index: 5;
+}
+
+header .header-search {
+    width: 100%;
+    max-width: 900px;
+}
+
+
+.showcase > .row {
+    min-height: 350px;
+}
+
+.showcase-art img {
+    width: 100%;
+    height: 245px;
+    object-fit: contain;
+}
+
+
+.homepage-content {
+    display: block;
+}
+
+.homepage-content > .row {
+    align-items: stretch;
+}
+
+
+.about-card {
+    height: 100%;
+}
+
+
+.category-grid {
+    display: flex;
+    align-items: stretch;
+}
+
+.category-grid > div {
+    display: flex;
+}
+
+.category-card {
+    width: 100%;
+    min-height: 190px;
+    height: 100%;
+    display: block;
+    text-align: center;
+    padding: 0;
+    cursor: pointer;
+}
+
+.category-card-content {
+    min-height: 190px;
+    height: 100%;
+}
+
+
+a.category-card {
+    color: inherit;
+}
+
+
+@media (max-width: 991.98px) {
+
+    .showcase > .row {
+        min-height: auto;
+    }
+
+    .showcase-art img {
+        height: 180px;
+    }
+
+    .homepage-content {
+        padding: 20px 3%;
+    }
+
+}
+
+@media (max-width: 575.98px) {
+
+    header .header-logo {
+        width: 200px;
+    }
+
+    .showcase-art img {
+        height: 130px;
+    }
+
+    .category-card,
+    .category-card-content {
+        min-height: 145px;
+    }
+
+}

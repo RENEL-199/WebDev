@@ -1,0 +1,598 @@
+
+
+
+.villagers-panel {
+    min-height: 900px;
+    padding-bottom: 25px;
+    font-family: "Nunito Sans", sans-serif;
+}
+
+
+
+.villager-heading {
+    position: relative;
+    overflow: hidden;
+    min-height: 290px;
+    padding: 45px 6% 35px;
+    color: white;
+    text-shadow: 2px 3px 4px rgba(20, 45, 75, 0.45);
+    font-family: "Nunito Sans", sans-serif;
+    border-bottom: 1px solid rgba(255,255,255,0.35);
+}
+
+.villager-intro-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+}
+
+.back-home {
+    display: inline-block;
+    color: #fff4b5;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-decoration: none;
+    margin-bottom: 25px;
+    transition: 0.2s;
+}
+
+.back-home:hover {
+    color: white;
+    transform: translateX(-4px);
+}
+
+.heading-decoration {
+    color: #ffe28a;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.villager-heading h1 {
+    font-family: "Fraunces", serif;
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 800;
+    line-height: 1.3;
+    color: #ffdc64;
+
+    text-shadow:
+        2px 3px 0 #8c5426,
+        4px 5px 0 rgba(35, 53, 75, 0.4);
+}
+
+.villager-heading > .villager-intro-content > p {
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    margin: 12px 0 20px;
+    max-width: 650px;
+}
+
+.villager-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.villager-stat {
+    display: grid;
+    grid-template-columns: 28px auto;
+    column-gap: 8px;
+    align-items: center;
+}
+
+.villager-stat span {
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.villager-stat i {
+    grid-row: span 2;
+    color: #ffe28a;
+    margin-right: 5px;
+    font-size: 22px;
+}
+
+.villager-stat small {
+    color: rgba(255,255,255,0.8);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+
+.villager-controls {
+    padding: 20px 4%;
+}
+
+.villager-search {
+    position: relative;
+}
+
+.villager-search i {
+    position: absolute;
+    left: 17px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #234c65;
+    font-size: 19px;
+}
+
+.villager-search input {
+    width: 100%;
+    height: 50px;
+    padding: 10px 15px 10px 45px;
+
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 18px;
+
+    background: rgba(231, 243, 255, 0.65);
+    color: #17354b;
+
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+
+    outline: none;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.villager-search input::placeholder {
+    color: #56758b;
+    font-weight: 500;
+}
+
+.villager-search input:focus {
+    background: rgba(255, 255, 255, 0.85);
+    border-color: white;
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.3);
+}
+
+
+
+.villager-filters {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.filter-btn,
+.season-btn {
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    background: rgba(207, 232, 250, 0.45);
+
+    color: #17354b;
+
+    border-radius: 30px;
+    padding: 10px 16px;
+
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+
+    transition: 0.2s;
+}
+
+.filter-btn:hover,
+.season-btn:hover,
+.filter-btn.active,
+.season-btn.active {
+    background: rgba(255, 255, 255, 0.85);
+    color: #245a76;
+    box-shadow: 0 4px 12px rgba(30, 75, 105, 0.12);
+}
+
+
+
+.season-filter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    padding: 10px 4% 30px;
+}
+
+.season-filter > span {
+    color: white;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-shadow: 1px 2px 3px #294a68;
+}
+
+.season-btn {
+    font-size: 13px;
+    padding: 9px 14px;
+}
+
+
+
+.results-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin: 10px 0 25px;
+    padding: 0 10px;
+}
+
+.results-heading h2 {
+    font-family: "Fraunces", serif;
+    font-size: clamp(23px, 2.5vw, 30px);
+    font-weight: 700;
+    line-height: 1.4;
+    color: white;
+    text-shadow: 2px 2px 3px #345c79;
+}
+
+.results-heading span {
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: white;
+    text-shadow: 1px 2px 3px #345c79;
+}
+
+
+
+.villager-card {
+    height: 100%;
+    min-height: 270px;
+
+    background: rgba(218, 235, 255, 0.48);
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 24px;
+
+    padding: 18px;
+
+    backdrop-filter: blur(9px);
+    -webkit-backdrop-filter: blur(9px);
+
+    text-align: center;
+    cursor: pointer;
+
+    transition: transform 0.25s, background 0.25s, box-shadow 0.25s;
+}
+
+.villager-card:hover {
+    transform: translateY(-7px);
+
+    background: rgba(242, 249, 255, 0.75);
+
+    box-shadow: 0 12px 25px rgba(23, 63, 95, 0.18);
+}
+
+.villager-portrait {
+    height: 145px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255, 255, 255, 0.28);
+    border-radius: 18px;
+
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.villager-portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+    image-rendering: pixelated;
+    transition: transform 0.25s;
+}
+
+.villager-card:hover .villager-portrait img {
+    transform: scale(1.08);
+}
+
+.villager-name {
+    font-family: "Fraunces", serif;
+    font-size: clamp(17px, 1.5vw, 20px);
+    font-weight: 700;
+    line-height: 1.4;
+
+    color: #183e55;
+    margin-bottom: 10px;
+}
+
+.villager-birthday {
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #3d6077;
+    margin-bottom: 8px;
+}
+
+.villager-type {
+    display: inline-block;
+    padding: 5px 12px;
+
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 20px;
+
+    color: #32566c;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+
+
+.loading-state,
+.error-state,
+.empty-state {
+    text-align: center;
+    color: white;
+    padding: 70px 20px;
+    text-shadow: 1px 2px 3px #294a68;
+    font-family: "Nunito Sans", sans-serif;
+}
+
+.loading-state p {
+    font-size: 17px;
+    font-weight: 600;
+    margin-top: 18px;
+}
+
+.error-state i,
+.empty-state i {
+    font-size: 45px;
+}
+
+.error-state h3,
+.empty-state h3 {
+    font-family: "Fraunces", serif;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 20px 0 10px;
+}
+
+.error-state p,
+.empty-state p {
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.retry-btn {
+    padding: 12px 20px;
+    border: 1px solid white;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.75);
+    color: #244e67;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    transition: 0.2s;
+}
+
+.retry-btn:hover {
+    background: white;
+    transform: translateY(-2px);
+}
+
+
+
+.villager-detail {
+    text-align: center;
+}
+
+.villager-detail-image {
+    width: 160px;
+    height: 180px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.villager-detail h2 {
+    font-family: "Fraunces", serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #20465e;
+    margin: 15px 0;
+}
+
+.villager-detail-description {
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.7;
+    color: #38596d;
+}
+
+.detail-information {
+    text-align: left;
+    background: rgba(179, 216, 240, 0.35);
+    border-radius: 15px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.detail-information h4 {
+    font-family: "Fraunces", serif;
+    font-size: 19px;
+    font-weight: 700;
+    color: #234b64;
+    margin-bottom: 12px;
+}
+
+.detail-information p {
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #38596d;
+    margin-bottom: 6px;
+}
+
+.gift-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.gift-item {
+    background: rgba(255, 255, 255, 0.7);
+    color: #34586e;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+
+.villager-footer {
+    text-align: center;
+    padding: 35px 15px 15px;
+    color: white;
+}
+
+.villager-footer p {
+    font-family: "Fraunces", serif;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.8;
+}
+
+.villager-footer p span {
+    color: #ffdd7a;
+    margin: 0 8px;
+}
+
+.villager-footer a {
+    color: #fff2b2;
+    text-decoration: none;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.villager-footer a:hover {
+    color: white;
+}
+
+
+
+@media (max-width: 991.98px) {
+
+    .villager-filters {
+        justify-content: flex-start;
+    }
+
+    .villager-heading {
+        padding-top: 40px;
+    }
+
+}
+
+@media (max-width: 767.98px) {
+
+    .villager-heading {
+        padding: 35px 15px 20px;
+    }
+
+    .villager-heading > .villager-intro-content > p {
+        font-size: 16px;
+    }
+
+    .villager-controls {
+        padding: 15px 20px;
+    }
+
+    .season-filter {
+        justify-content: flex-start;
+        padding: 10px 20px 25px;
+    }
+
+    .results-heading {
+        margin-bottom: 18px;
+    }
+
+    .villager-card {
+        min-height: 240px;
+        padding: 12px;
+    }
+
+    .villager-portrait {
+        height: 125px;
+    }
+
+}
+
+@media (max-width: 575.98px) {
+
+    .villager-heading h1 {
+        font-size: 29px;
+    }
+
+    .villager-heading > .villager-intro-content > p {
+        font-size: 15px;
+    }
+
+    .villager-stats {
+        gap: 5px 15px;
+    }
+
+    .villager-stat span {
+        font-size: 13px;
+    }
+
+    .filter-btn {
+        font-size: 12px;
+        padding: 9px 12px;
+    }
+
+    .season-filter > span {
+        width: 100%;
+    }
+
+    .season-btn {
+        font-size: 12px;
+        padding: 8px 11px;
+    }
+
+    .villager-card {
+        min-height: 210px;
+        border-radius: 18px;
+    }
+
+    .villager-portrait {
+        height: 105px;
+    }
+
+    .villager-name {
+        font-size: 16px;
+    }
+
+    .results-heading h2 {
+        font-size: 22px;
+    }
+
+    .villager-detail h2 {
+        font-size: 24px;
+    }
+
+    .villager-detail-image {
+        width: 120px;
+        height: 140px;
+    }
+
+}

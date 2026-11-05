@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pelican Pages | Stardew Valley Encyclopedia</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="top-note">
+        ✦ A LITTLE FIELD GUIDE TO THE VALLEY ✦
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg site-nav sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand brand" href="#">
+                <span class="brand-mark">✿</span>
+                PELICAN <em>PAGES</em>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNav">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+
+                <ul class="navbar-nav ms-auto gap-lg-3">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#explore">Explore</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                            href="https://stardewvalleywiki.com/"
+                            target="_blank">
+                            Official Wiki ↗
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+
+        <div class="container hero-content">
+
+            <div class="hero-kicker">
+                ✦ YOUR LITTLE GUIDE TO PELICAN TOWN
+            </div>
+
+            <h1>
+                Welcome to<br>
+                <span>the Valley.</span>
+            </h1>
+
+            <p class="hero-copy">
+                From the people you meet to the things you grow,
+                discover a little more about your favorite place
+                to call home.
+            </p>
+
+            <a href="#explore" class="btn btn-sage btn-lg">
+                Explore the encyclopedia
+                <i class="bi bi-arrow-down-right"></i>
+            </a>
+
+            <div class="hero-stamp">
+                <span>EST.</span>
+                <strong>YEAR 1</strong>
+                <small>SPRING</small>
+            </div>
+
+        </div>
+
+        <div class="hero-bottom">
+            ✿ TAKE YOUR TIME. THERE'S NO RUSH. ✿
+        </div>
+
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro-strip">
+        <div class="container d-flex justify-content-between flex-wrap gap-3">
+
+            <p class="mb-0">
+                ✦ A fan-made field guide for curious farmers.
+            </p>
+
+            <p class="mb-0 intro-right">
+                FARM • FISH • FORAGE • FRIENDSHIP
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Encyclopedia -->
+    <section class="section-pad" id="explore">
+
+        <div class="container">
+
+            <div class="section-heading text-center">
+
+                <span class="eyebrow">
+                    THE VALLEY AT YOUR FINGERTIPS
+                </span>
+
+                <h2>What are we looking for?</h2>
+
+                <p>
+                    Pick a page, wander around, and see what you find.
+                </p>
+
+            </div>
+
+            <!-- Categories -->
+            <div class="row g-3 mb-5">
+
+                <div class="col-6 col-lg-3">
+                    <button class="category-tile active"
+                        data-category="villagers">
+
+                        <span class="tile-icon">♟</span>
+                        <strong>Villagers</strong>
+                        <small>Meet the locals</small>
+
+                    </button>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <button class="category-tile"
+                        data-category="crops">
+
+                        <span class="tile-icon">✿</span>
+                        <strong>Crops</strong>
+                        <small>Grow your farm</small>
+
+                    </button>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <button class="category-tile"
+                        data-category="fish">
+
+                        <span class="tile-icon">♧</span>
+                        <strong>Fish</strong>
+                        <small>What's biting?</small>
+
+                    </button>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <button class="category-tile"
+                        data-category="items">
+
+                        <span class="tile-icon">◇</span>
+                        <strong>Items</strong>
+                        <small>Find useful things</small>
+
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Search and heading -->
+            <div class="browse-header">
+
+                <div>
+                    <span class="eyebrow" id="listEyebrow">
+                        GET TO KNOW YOUR NEIGHBORS
+                    </span>
+
+                    <h2 id="listTitle">
+                        Villagers <span class="heading-flower">✿</span>
+                    </h2>
+                </div>
+
+                <div class="search-wrap">
+
+                    <i class="bi bi-search"></i>
+
+                    <input type="search"
+                        id="searchInput"
+                        class="form-control"
+                        placeholder="Search the valley...">
+
+                </div>
+
+            </div>
+
+            <!-- Filters -->
+            <div class="filter-row" id="filterRow"></div>
+
+            <!-- Results count -->
+            <div class="results-meta" id="resultsMeta">
+                Loading the valley's records...
+            </div>
+
+            <!-- API Results -->
+            <div class="row g-3 entry-grid" id="entriesGrid">
+
+                <div class="col-12">
+                    <div class="loading-state">
+                        Gathering notes from the valley...
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Load more -->
+            <div class="text-center mt-4">
+
+                <button class="btn btn-outline-sage d-none"
+                    id="loadMore">
+
+                    Show more
+                    <i class="bi bi-arrow-down"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Season Banner -->
+    <section class="season-banner">
+
+        <div class="container season-inner">
+
+            <div>
+
+                <span class="eyebrow light">
+                    A NOTE FROM THE FARM
+                </span>
+
+                <h2>
+                    Every season has<br>
+                    something special.
+                </h2>
+
+                <p>
+                    There's always something new to discover,
+                    whether it's your first spring or your
+                    hundredth winter.
+                </p>
+
+            </div>
+
+            <div class="season-icons">
+                <span>🌸</span>
+                <span>☀️</span>
+                <span>🍂</span>
+                <span>❄️</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about-section section-pad" id="about">
+
+        <div class="container about-card">
+
+            <div class="about-flower">✿</div>
+
+            <span class="eyebrow">
+                A FAN-MADE PROJECT
+            </span>
+
+            <h2>
+                Made for the love<br>
+                of the little things.
+            </h2>
+
+            <p>
+                Pelican Pages is a simple Stardew Valley
+                encyclopedia made for exploring game data
+                in one cozy place. Entries and item artwork
+                are loaded from an open-source community dataset.
+            </p>
+
+            <div class="about-links">
+
+                <a href="https://github.com/chiefpansancolt/stardew-valley-data"
+                    target="_blank">
+                    Data source ↗
+                </a>
+
+                <a href="https://stardewvalleywiki.com/"
+                    target="_blank">
+                    Stardew Valley Wiki ↗
+                </a>
+
+            </div>
+
+            <small class="disclaimer">
+                Stardew Valley is the property of ConcernedApe.
+                This is an unofficial fan project.
+            </small>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container d-flex justify-content-between flex-wrap gap-2">
+
+            <span>✿ PELICAN PAGES</span>
+
+            <span>
+                Made with a little pixel love · 2026
+            </span>
+
+        </div>
+
+    </footer>
+
+    <!-- Details Modal -->
+    <div class="modal fade" id="entryModal" tabindex="-1">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content detail-modal">
+
+                <button type="button"
+                    class="btn-close ms-auto"
+                    data-bs-dismiss="modal">
+                </button>
+
+                <div id="modalContent"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script type="module" src="js/app.js"></script>
+
+</body>
+</html>

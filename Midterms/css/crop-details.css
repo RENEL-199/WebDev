@@ -1,0 +1,332 @@
+
+
+
+.crop-detail-panel {
+    padding: 30px 6% 25px;
+    color: #344d3b;
+    font-family: "Nunito Sans", sans-serif;
+}
+
+.detail-navigation {
+    margin-bottom: 35px;
+}
+
+.detail-navigation a {
+    color: rgba(255,255,255,0.9);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.detail-navigation a:hover {
+    color: #f5d99b;
+}
+
+.detail-hero {
+    display: grid;
+    grid-template-columns: minmax(220px, 0.8fr) 1.2fr;
+    align-items: center;
+    gap: 45px;
+    padding: 40px;
+    border: 1px solid rgba(255,255,255,0.55);
+    border-radius: 25px;
+    background: rgba(233, 244, 226, 0.58);
+    backdrop-filter: blur(15px);
+}
+
+.detail-art {
+    min-height: 260px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.detail-art-circle {
+    position: absolute;
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.58);
+    border: 1px solid rgba(255,255,255,0.8);
+}
+
+.detail-art img {
+    position: relative;
+    z-index: 1;
+    width: 190px;
+    height: 190px;
+    object-fit: contain;
+    image-rendering: pixelated;
+    filter: drop-shadow(0 12px 12px rgba(44,72,45,0.15));
+}
+
+.detail-eyebrow {
+    color: #738d66;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.detail-heading h1 {
+    font-family: "Fraunces", serif;
+    font-size: clamp(38px, 5vw, 62px);
+    font-weight: 800;
+    color: #344d3b;
+    margin: 10px 0;
+}
+
+.detail-heading > p {
+    color: #627660;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.detail-seasons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.detail-seasons span {
+    padding: 7px 14px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.8);
+    color: #526d50;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.detail-section {
+    margin-top: 45px;
+}
+
+.detail-section-heading {
+    margin-bottom: 22px;
+}
+
+.detail-section-heading .section-eyebrow,
+.detail-info-card .section-eyebrow {
+    color: #ead29d;
+}
+
+.detail-section-heading h2,
+.detail-info-card h2 {
+    font-family: "Fraunces", serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #fff7e5;
+    margin-top: 5px;
+    text-shadow: 0 2px 7px rgba(30,55,38,0.3);
+}
+
+
+
+.growing-info-card {
+    height: 100%;
+    padding: 22px;
+    border: 1px solid rgba(255,255,255,0.6);
+    border-radius: 18px;
+    background: rgba(239,247,236,0.58);
+    backdrop-filter: blur(12px);
+}
+
+.growing-info-card i {
+    font-size: 24px;
+    color: #82976b;
+}
+
+.growing-info-card small {
+    display: block;
+    margin-top: 13px;
+    color: #73836d;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.growing-info-card strong {
+    display: block;
+    margin-top: 3px;
+    color: #344d3b;
+    font-family: "Fraunces", serif;
+    font-size: 23px;
+}
+
+
+
+.growth-stages {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding: 25px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 20px;
+    background: rgba(239,247,236,0.5);
+    backdrop-filter: blur(12px);
+}
+
+.growth-stage {
+    flex: 1 1 90px;
+    min-width: 80px;
+    text-align: center;
+    padding: 12px 5px;
+}
+
+.growth-stage img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.growth-stage small {
+    display: block;
+    margin-top: 8px;
+    color: #526d50;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+
+.detail-info-card {
+    height: 100%;
+    padding: 25px;
+    border: 1px solid rgba(255,255,255,0.6);
+    border-radius: 20px;
+    background: rgba(239,247,236,0.55);
+    backdrop-filter: blur(12px);
+}
+
+.detail-info-card h2 {
+    color: #344d3b;
+    text-shadow: none;
+    margin-bottom: 20px;
+}
+
+.detail-info-card .section-eyebrow {
+    color: #758e70;
+}
+
+.detail-info-card p {
+    margin-bottom: 10px;
+    color: #5a7057;
+    font-size: 14px;
+}
+
+.detail-info-card strong {
+    color: #344d3b;
+}
+
+.seed-display {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.seed-display img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.detail-state {
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+}
+
+.detail-state > i {
+    font-size: 50px;
+}
+
+.detail-state h2 {
+    font-family: "Fraunces", serif;
+    margin: 15px 0;
+}
+
+.detail-state .spinner-border {
+    color: #f4d99c;
+}
+
+.detail-back-button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 20px;
+    background: #f6f0df;
+    color: #526d50;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 800;
+}
+
+.crop-detail-footer {
+    text-align: center;
+    padding: 40px 10px 15px;
+    color: white;
+}
+
+.crop-detail-footer p {
+    font-family: "Fraunces", serif;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.crop-detail-footer a {
+    color: #f4d99c;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+
+
+@media (max-width: 767px) {
+
+    .crop-detail-panel {
+        padding: 20px 4%;
+    }
+
+    .detail-hero {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 25px;
+        text-align: center;
+    }
+
+    .detail-art {
+        min-height: 190px;
+    }
+
+    .detail-art-circle {
+        width: 170px;
+        height: 170px;
+    }
+
+    .detail-art img {
+        width: 140px;
+        height: 140px;
+    }
+
+    .detail-seasons {
+        justify-content: center;
+    }
+
+    .detail-section-heading h2,
+    .detail-info-card h2 {
+        font-size: 25px;
+    }
+
+    .growth-stages {
+        justify-content: center;
+        gap: 5px;
+        padding: 15px;
+    }
+
+}

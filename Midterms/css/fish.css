@@ -1,0 +1,861 @@
+
+
+
+.fish-panel {
+    min-height: 900px;
+    padding-bottom: 25px;
+    font-family: "Nunito Sans", sans-serif;
+}
+
+
+
+.fish-intro {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+
+    padding: 45px 6% 35px;
+    min-height: 290px;
+
+    border-bottom: 1px solid rgba(255,255,255,0.35);
+}
+
+.fish-intro-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+}
+
+.fish-back-link {
+    display: inline-block;
+    color: #fff2b2;
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none;
+    margin-bottom: 25px;
+    transition: 0.2s;
+}
+
+.fish-back-link:hover {
+    color: white;
+    transform: translateX(-4px);
+}
+
+.section-eyebrow {
+    display: block;
+    color: #fff0b2;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    text-shadow: 1px 2px 3px rgba(25, 55, 75, 0.3);
+}
+
+.fish-intro h1 {
+    font-family: "Fraunces", serif;
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 800;
+    line-height: 1.15;
+    color: #fff0b2;
+
+    text-shadow:
+        2px 3px 0 #8c5426,
+        4px 5px 0 rgba(35, 53, 75, 0.3);
+
+    margin-bottom: 15px;
+}
+
+.fish-intro-content > p {
+    max-width: 600px;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.7;
+    text-shadow: 1px 2px 3px rgba(20, 45, 75, 0.4);
+}
+
+.fish-intro-decoration {
+    position: absolute;
+    right: 8%;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 230px;
+    height: 190px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    color: rgba(255,255,255,0.22);
+}
+
+.fish-intro-decoration i {
+    font-size: 90px;
+}
+
+.fish-intro-decoration span {
+    font-size: 60px;
+    transform: rotate(90deg);
+}
+
+
+
+.fish-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.fish-stat {
+    display: grid;
+    grid-template-columns: 28px auto;
+    column-gap: 8px;
+    align-items: center;
+}
+
+.fish-stat i {
+    grid-row: span 2;
+    color: #ffe28a;
+    font-size: 22px;
+}
+
+.fish-stat span {
+    color: white;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.fish-stat small {
+    color: rgba(255,255,255,0.8);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+
+.fish-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    padding: 25px 4%;
+}
+
+.fish-search {
+    position: relative;
+    flex: 1;
+    min-width: 230px;
+    max-width: 420px;
+}
+
+.fish-search i {
+    position: absolute;
+    left: 17px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #234c65;
+    font-size: 18px;
+}
+
+.fish-search input {
+    width: 100%;
+    height: 48px;
+    padding: 10px 15px 10px 45px;
+
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 18px;
+
+    background: rgba(231,243,255,0.65);
+    color: #17354b;
+
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+
+    outline: none;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.fish-search input::placeholder {
+    color: #56758b;
+}
+
+.fish-search input:focus {
+    background: rgba(255,255,255,0.85);
+    border-color: white;
+    box-shadow: 0 0 12px rgba(255,255,255,0.3);
+}
+
+
+
+.fish-type-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.fish-type-btn,
+.fish-season-btn {
+    border: 1px solid rgba(255,255,255,0.7);
+    background: rgba(207,232,250,0.45);
+
+    color: #17354b;
+    border-radius: 30px;
+
+    padding: 9px 15px;
+
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+
+    transition: 0.2s;
+}
+
+.fish-type-btn:hover,
+.fish-season-btn:hover,
+.fish-type-btn.active,
+.fish-season-btn.active {
+    background: rgba(255,255,255,0.9);
+    color: #245a76;
+    box-shadow: 0 4px 12px rgba(30,75,105,0.12);
+}
+
+
+
+.fish-filter-section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px 35px;
+
+    padding: 10px 4% 30px;
+
+    border-bottom: 1px solid rgba(255,255,255,0.25);
+}
+
+.filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.filter-label {
+    color: white;
+    font-size: 13px;
+    font-weight: 800;
+    white-space: nowrap;
+    text-shadow: 1px 2px 3px #294a68;
+}
+
+.filter-label i {
+    color: #ffe28a;
+    margin-right: 5px;
+}
+
+.fish-season-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.fish-select {
+    min-width: 150px;
+    padding: 9px 35px 9px 13px;
+
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 20px;
+
+    background-color: rgba(207,232,250,0.65);
+    color: #17354b;
+
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+
+    outline: none;
+    cursor: pointer;
+}
+
+.fish-select:focus {
+    background-color: rgba(255,255,255,0.9);
+}
+
+
+
+.fish-results {
+    padding: 30px 3.5%;
+}
+
+.fish-results-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-bottom: 25px;
+}
+
+.fish-results-heading h2 {
+    color: white;
+    font-family: "Fraunces", serif;
+    font-size: clamp(25px, 3vw, 32px);
+    font-weight: 800;
+    text-shadow: 2px 2px 3px #345c79;
+}
+
+#resultsCount {
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    text-shadow: 1px 2px 3px #345c79;
+}
+
+
+
+.fish-card {
+    height: 100%;
+    min-height: 265px;
+
+    padding: 15px;
+
+    background: rgba(218,235,255,0.48);
+    border: 1px solid rgba(255,255,255,0.65);
+    border-radius: 22px;
+
+    backdrop-filter: blur(9px);
+    -webkit-backdrop-filter: blur(9px);
+
+    text-align: center;
+    cursor: pointer;
+
+    transition: transform 0.25s, background 0.25s, box-shadow 0.25s;
+}
+
+.fish-card:hover {
+    transform: translateY(-7px);
+
+    background: rgba(242,249,255,0.8);
+
+    box-shadow: 0 12px 25px rgba(23,63,95,0.18);
+}
+
+.fish-image {
+    height: 125px;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(255,255,255,0.35);
+    border-radius: 17px;
+
+    margin-bottom: 14px;
+    overflow: hidden;
+}
+
+.fish-image img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+
+    image-rendering: pixelated;
+    transition: transform 0.25s;
+}
+
+.fish-card:hover .fish-image img {
+    transform: scale(1.12);
+}
+
+.fish-name {
+    color: #183e55;
+    font-family: "Fraunces", serif;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 9px;
+}
+
+.fish-card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.fish-tag {
+    display: inline-block;
+    padding: 4px 9px;
+
+    background: rgba(255,255,255,0.65);
+    border-radius: 20px;
+
+    color: #32566c;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.fish-price {
+    color: #3d6077;
+    font-size: 14px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.fish-price i {
+    color: #c18b27;
+}
+
+
+.legendary-tag {
+    background: rgba(255,220,130,0.8);
+    color: #79501b;
+}
+
+
+
+.fish-loading,
+.fish-error,
+.fish-empty {
+    text-align: center;
+    color: white;
+    padding: 70px 20px;
+    text-shadow: 1px 2px 3px #294a68;
+}
+
+.fish-loading .spinner-border {
+    width: 40px;
+    height: 40px;
+    color: #ffe28a;
+}
+
+.fish-loading p {
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.fish-error > i,
+.fish-empty > i {
+    font-size: 48px;
+}
+
+.fish-error h3,
+.fish-empty h3 {
+    font-family: "Fraunces", serif;
+    font-size: 28px;
+    font-weight: 800;
+    margin: 15px 0 8px;
+}
+
+.fish-error p,
+.fish-empty p {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.fish-error button {
+    padding: 10px 20px;
+    border: 1px solid white;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.8);
+    color: #244e67;
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 800;
+    transition: 0.2s;
+}
+
+.fish-error button:hover {
+    background: white;
+    transform: translateY(-2px);
+}
+
+
+
+.fish-footer {
+    text-align: center;
+    padding: 35px 15px 15px;
+    color: white;
+}
+
+.fish-footer > span {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.fish-footer p {
+    font-family: "Fraunces", serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.fish-footer p i {
+    color: #ffe28a;
+}
+
+.fish-footer a {
+    color: #fff2b2;
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.fish-footer a:hover {
+    color: white;
+}
+
+
+
+
+.fish-detail-wrapper {
+    padding: 40px 5%;
+    min-height: 700px;
+}
+
+.fish-detail-image {
+    position: relative;
+    min-height: 300px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    background: rgba(218,235,255,0.48);
+    border: 1px solid rgba(255,255,255,0.65);
+    border-radius: 30px;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    padding: 30px;
+}
+
+.fish-detail-image img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.detail-category {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 6px 16px;
+
+    background: rgba(255,255,255,0.7);
+    border-radius: 20px;
+
+    color: #32566c;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+#fishDetailContent h1 {
+    color: white;
+    font-family: "Fraunces", serif;
+    font-size: clamp(35px, 5vw, 48px);
+    font-weight: 800;
+    text-shadow: 2px 3px 4px #345c79;
+    margin-bottom: 15px;
+}
+
+.fish-detail-description {
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.8;
+    text-shadow: 1px 2px 3px #345c79;
+}
+
+.fish-detail-price {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-top: 25px;
+    padding: 18px;
+
+    background: rgba(218,235,255,0.45);
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 18px;
+}
+
+.fish-detail-price > i {
+    color: #ffe28a;
+    font-size: 35px;
+}
+
+.fish-detail-price small {
+    color: #fff2b2;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.fish-detail-price h3 {
+    color: white;
+    font-family: "Fraunces", serif;
+    font-size: 25px;
+    font-weight: 800;
+    margin: 3px 0 0;
+}
+
+.fish-detail-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.fish-detail-tags span {
+    background: rgba(255,255,255,0.75);
+    color: #32566c;
+    border-radius: 20px;
+    padding: 7px 13px;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.fish-info-box {
+    height: 100%;
+    padding: 20px;
+
+    background: rgba(218,235,255,0.48);
+    border: 1px solid rgba(255,255,255,0.65);
+    border-radius: 20px;
+
+    backdrop-filter: blur(9px);
+    -webkit-backdrop-filter: blur(9px);
+}
+
+.fish-info-box h3 {
+    color: #234b64;
+    font-family: "Fraunces", serif;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.fish-info-box h3 i {
+    color: #397b9a;
+    margin-right: 5px;
+}
+
+.fish-info-box p {
+    color: #38596d;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.fish-extra-info {
+    margin-top: 40px;
+}
+
+.fish-extra-info > h2 {
+    color: white;
+    font-family: "Fraunces", serif;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 3px #345c79;
+}
+
+.difficulty-track {
+    width: 100%;
+    height: 9px;
+    background: rgba(255,255,255,0.55);
+    border-radius: 20px;
+    margin-top: 12px;
+    overflow: hidden;
+}
+
+.difficulty-track div {
+    height: 100%;
+    width: 0;
+    background: #438d9d;
+    border-radius: 20px;
+    transition: width 0.5s;
+}
+
+.fish-error a {
+    display: inline-block;
+    color: #fff2b2;
+    font-weight: 800;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+@media (max-width: 767.98px) {
+
+    .fish-detail-wrapper {
+        padding: 30px 20px;
+    }
+
+    .fish-detail-image {
+        min-height: 240px;
+    }
+
+    .fish-detail-image img {
+        height: 170px;
+    }
+
+}
+
+
+
+
+@media (max-width: 991.98px) {
+
+    .fish-intro-decoration {
+        right: 2%;
+        opacity: 0.5;
+    }
+
+    .fish-controls {
+        align-items: flex-start;
+    }
+
+    .fish-search {
+        max-width: 100%;
+        flex-basis: 100%;
+    }
+
+    .fish-filter-section {
+        gap: 18px;
+    }
+
+}
+
+@media (max-width: 767.98px) {
+
+    .fish-intro {
+        padding: 35px 25px;
+        min-height: 280px;
+    }
+
+    .fish-intro-decoration {
+        right: -40px;
+        opacity: 0.25;
+    }
+
+    .fish-intro h1 {
+        font-size: 38px;
+    }
+
+    .fish-intro-content > p {
+        font-size: 15px;
+    }
+
+    .fish-stats {
+        gap: 15px;
+    }
+
+    .fish-controls {
+        padding: 20px;
+    }
+
+    .fish-filter-section {
+        padding: 10px 20px 25px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .fish-results {
+        padding: 25px 20px;
+    }
+
+    .fish-card {
+        min-height: 240px;
+        padding: 12px;
+    }
+
+    .fish-image {
+        height: 115px;
+    }
+
+}
+
+@media (max-width: 575.98px) {
+
+    .fish-intro {
+        padding: 30px 20px;
+    }
+
+    .fish-intro h1 {
+        font-size: 33px;
+    }
+
+    .fish-intro-decoration {
+        display: none;
+    }
+
+    .fish-stats {
+        gap: 12px 20px;
+    }
+
+    .fish-stat span {
+        font-size: 14px;
+    }
+
+    .fish-type-filters {
+        width: 100%;
+    }
+
+    .fish-type-btn {
+        flex: 1;
+        padding: 9px 10px;
+        font-size: 11px;
+    }
+
+    .fish-season-filters {
+        width: 100%;
+    }
+
+    .fish-season-btn {
+        font-size: 11px;
+        padding: 8px 11px;
+    }
+
+    .filter-group {
+        width: 100%;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .fish-select {
+        width: 100%;
+    }
+
+    .fish-results-heading h2 {
+        font-size: 25px;
+    }
+
+    .fish-name {
+        font-size: 16px;
+    }
+
+    .fish-image {
+        height: 100px;
+    }
+
+    .fish-card {
+        min-height: 215px;
+        border-radius: 17px;
+    }
+
+}

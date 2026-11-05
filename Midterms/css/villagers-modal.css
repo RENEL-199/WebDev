@@ -1,0 +1,285 @@
+
+
+.vp {
+    --vp-accent: #8fc3e3;          
+    --vp-ink: #183e55;
+    --vp-ink-soft: #3d6077;
+    --vp-panel: rgba(179, 216, 240, 0.35);
+
+    padding: 6px 4px 4px;
+    text-align: left;
+}
+
+.vp[data-season="spring"] { --vp-accent: #9ad48f; }
+.vp[data-season="summer"] { --vp-accent: #ffd665; }
+.vp[data-season="fall"]   { --vp-accent: #e9a35c; }
+.vp[data-season="winter"] { --vp-accent: #a8d8f5; }
+
+
+
+
+.vp-header {
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    gap: 22px;
+    align-items: center;
+
+    padding-bottom: 22px;
+    margin-bottom: 20px;
+    border-bottom: 3px dotted rgba(36, 90, 118, 0.25);
+}
+
+.vp-portrait {
+    height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255, 255, 255, 0.45);
+    border: 3px solid var(--vp-accent);
+    border-radius: 14px;
+    box-shadow: 0 4px 0 rgba(35, 76, 101, 0.25);
+}
+
+.vp-portrait img {
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.vp-name {
+    font-family: "Press Start 2P", monospace;
+    font-size: clamp(16px, 3vw, 22px);
+    line-height: 1.5;
+    color: var(--vp-ink);
+    margin: 0 0 12px;
+}
+
+.vp-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.vp-badge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.7);
+    color: #32566c;
+    font-size: 17px;
+}
+
+.vp-badge-season {
+    background: var(--vp-accent);
+    color: #1d3f55;
+}
+
+.vp-description {
+    margin: 0;
+    max-width: 52ch;
+    font-size: 21px;
+    line-height: 1.3;
+    color: var(--vp-ink-soft);
+}
+
+
+
+
+.vp-section {
+    background: var(--vp-panel);
+    border-radius: 15px;
+    padding: 16px 18px;
+    margin-bottom: 14px;
+}
+
+.vp-title {
+    font-family: "Press Start 2P", monospace;
+    font-size: 10px;
+    line-height: 1.6;
+    color: #234b64;
+    margin: 0 0 14px;
+}
+
+
+
+
+.vp-facts {
+    margin: 0;
+}
+
+.vp-fact {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    padding: 3px 0;
+    font-size: 20px;
+}
+
+.vp-fact dt {
+    font-weight: normal;
+    color: var(--vp-ink-soft);
+}
+
+.vp-fact dd {
+    margin: 0;
+    color: var(--vp-ink);
+    text-align: right;
+}
+
+.vp-leader {
+    flex: 1;
+    min-width: 12px;
+    border-bottom: 2px dotted rgba(36, 90, 118, 0.35);
+    transform: translateY(-4px);
+}
+
+
+
+
+.vp-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+}
+
+.vp-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 6px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 30px;
+    background: rgba(207, 232, 250, 0.45);
+    color: var(--vp-ink);
+
+    font-family: "VT323", monospace;
+    font-size: 19px;
+    line-height: 1;
+    transition: background 0.2s;
+}
+
+.vp-tab:hover,
+.vp-tab.active {
+    background: rgba(255, 255, 255, 0.9);
+    color: #245a76;
+}
+
+.vp-tab.active {
+    box-shadow: 0 3px 0 var(--vp-accent);
+}
+
+.vp-tab-count {
+    min-width: 20px;
+    padding: 2px 6px;
+    border-radius: 10px;
+    background: rgba(36, 90, 118, 0.14);
+    font-size: 16px;
+    text-align: center;
+}
+
+.vp-gifts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.vp .gift-item {
+    padding: 4px 12px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.7);
+    color: #34586e;
+    font-size: 18px;
+}
+
+.vp-empty {
+    margin: 0;
+    font-size: 19px;
+    color: var(--vp-ink-soft);
+}
+
+
+
+
+.vp-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 6px;
+}
+
+.vp-nav-pos {
+    font-size: 18px;
+    color: var(--vp-ink-soft);
+}
+
+.vp-nav-btn {
+    padding: 9px 15px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 30px;
+    background: rgba(207, 232, 250, 0.45);
+    color: var(--vp-ink);
+
+    font-family: "Press Start 2P", monospace;
+    font-size: 8px;
+    transition: 0.2s;
+}
+
+.vp-nav-btn:hover {
+    background: rgba(255, 255, 255, 0.9);
+    color: #245a76;
+}
+
+.vp-tab:focus-visible,
+.vp-nav-btn:focus-visible {
+    outline: 2px solid #245a76;
+    outline-offset: 2px;
+}
+
+
+
+
+@media (max-width: 575.98px) {
+
+    .vp-header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        text-align: center;
+        gap: 16px;
+    }
+
+    .vp-portrait {
+        width: 140px;
+        height: 150px;
+    }
+
+    .vp-badges {
+        justify-content: center;
+    }
+
+    .vp-description {
+        font-size: 19px;
+    }
+
+    .vp-section {
+        padding: 14px;
+    }
+
+    .vp-fact {
+        font-size: 18px;
+    }
+
+    .vp-nav-btn {
+        font-size: 7px;
+        padding: 8px 11px;
+    }
+
+}

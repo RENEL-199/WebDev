@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Villagers | Stardew Valley Wiki</title>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <link rel="stylesheet" href="css/villagers.css">
+    <link rel="stylesheet" href="css/villagers-modal.css">
+</head>
+
+<body>
+
+
+    <div class="page-background"></div>
+
+
+    <header class="main-header container-fluid px-3 px-md-4 py-3">
+
+        <div class="header-logo">
+            <a href="index.html">
+                <img src="assets/Site-logo.png" alt="Stardew Valley Wiki">
+            </a>
+        </div>
+
+        <div class="header-search">
+            <i class="bi bi-search"></i>
+            <input type="search" id="globalSearch" placeholder="Search the valley..." autocomplete="off">
+        </div>
+
+    </header>
+
+
+
+    <main class="container-fluid main-wrapper">
+
+        <div class="homepage-panel villagers-panel">
+
+
+            <section class="villager-heading">
+                <div class="villager-intro-content">
+                    <a href="index.html" class="back-home">
+                        <i class="bi bi-arrow-left"></i>
+                        Back to homepage
+                    </a>
+
+                    
+                    <h1>Villagers of the Valley</h1>
+
+                    <p>
+                        Discover the residents of Pelican Town, learn their
+                        schedules, and find the perfect gifts to brighten their day.
+                    </p>
+
+                    <div class="villager-stats">
+                        <div class="villager-stat">
+                            <i class="bi bi-people-fill"></i>
+                            <span id="villagerCount">Loading...</span>
+                            <small>Villagers</small>
+                        </div>
+
+                        <div class="villager-stat">
+                            <i class="bi bi-heart-fill"></i>
+                            <span id="marriageableCount">--</span>
+                            <small>Marriage candidates</small>
+                        </div>
+
+                        <div class="villager-stat">
+                            <i class="bi bi-house-heart-fill"></i>
+                            <span>Pelican Town</span>
+                            <small>Community location</small>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <section class="villager-controls container-fluid">
+
+                <div class="row g-3 align-items-center">
+
+                    <div class="col-12 col-lg-5">
+
+                        <div class="villager-search">
+                            <i class="bi bi-search"></i>
+
+                            <input type="search" id="villagerSearch" placeholder="Find a villager...">
+                        </div>
+
+                    </div>
+
+                    <div class="col-12 col-lg-7">
+
+                        <div class="villager-filters">
+
+                            <button class="filter-btn active" data-filter="all">
+                                ALL
+                            </button>
+
+                            <button class="filter-btn" data-filter="marriageable">
+                                MARRIAGE CANDIDATES
+                            </button>
+
+                            <button class="filter-btn" data-filter="other">
+                                OTHER VILLAGERS
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <section class="season-filter container-fluid">
+
+                <span>FILTER BY BIRTHDAY:</span>
+
+                <button class="season-btn active" data-season="all">ALL</button>
+                <button class="season-btn" data-season="spring">🌸 SPRING</button>
+                <button class="season-btn" data-season="summer">☀️ SUMMER</button>
+                <button class="season-btn" data-season="fall">🍂 FALL</button>
+                <button class="season-btn" data-season="winter">❄️ WINTER</button>
+
+            </section>
+
+
+
+            <section class="villager-results container-fluid">
+
+                <div class="results-heading">
+                    <h2>THE PEOPLE OF PELICAN TOWN</h2>
+                    <span id="resultsCount">Loading villagers...</span>
+                </div>
+
+
+
+                <div id="loadingState" class="loading-state">
+
+                    <div class="spinner-border text-light" role="status"></div>
+
+                    <p>Gathering information from the valley...</p>
+
+                </div>
+
+
+
+                <div id="errorState" class="error-state d-none">
+
+                    <i class="bi bi-cloud-slash"></i>
+
+                    <h3>OOPS!</h3>
+
+                    <p>We couldn't connect to the valley right now.</p>
+
+                    <button class="retry-btn" id="retryButton">
+                        TRY AGAIN
+                    </button>
+
+                </div>
+
+
+
+                <div class="row g-3 g-md-4" id="villagerGrid">
+                </div>
+
+
+
+                <div id="emptyState" class="empty-state d-none">
+
+                    <i class="bi bi-search"></i>
+
+                    <h3>NO VILLAGERS FOUND</h3>
+
+                    <p>Try another name or filter.</p>
+
+                </div>
+
+            </section>
+
+
+
+            <footer class="villager-footer">
+
+                <p>
+                    <span>✦</span>
+                    EVERYONE HAS A STORY TO TELL
+                    <span>✦</span>
+                </p>
+
+                <a href="index.html">
+                    RETURN TO THE VALLEY
+                </a>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+
+
+    <div class="modal fade" id="villagerModal" tabindex="-1">
+
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+
+            <div class="modal-content detail-modal">
+
+                <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal">
+                </button>
+
+                <div id="villagerModalContent"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <script src="js/villagers.js"></script>
+
+</body>
+
+</html>
